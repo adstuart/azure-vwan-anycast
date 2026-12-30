@@ -16,7 +16,7 @@
         - [Baseline](#baseline)
         - [Primary region failure](#primary-region-failure)
         - [Primary region recovery](#primary-region-recovery)
-    - [Caveat Empor](#caveat-empor)
+    - [Caveat Emptor](#caveat-emptor)
     - [Future enhancement / work](#future-enhancement--work)
 
 ## Introduction
@@ -266,7 +266,7 @@ Total fail-back time <1s.
 
 ![](images/2021-11-11-15-30-12.png)
 
-## Caveat Empor
+## Caveat Emptor
 
 The above is proof of value/function only, a production grade implementation would add additional resilience, security and automation, both on the frontend network infra, but also system state sync on the backend.
 
